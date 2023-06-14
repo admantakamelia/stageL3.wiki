@@ -2,4 +2,5 @@
 
 # Données initiales du stage #
 * [Le cahier des charges du projet.](https://github.com/admantakamelia/stageL3/blob/main/d%C3%A9tail_cahier_des_charges.pdf)
+* [Lien vers le GoogleSheet utilisé pour la réseravtion des bureaux de IBISC, site Pelvoux.](https://docs.google.com/spreadsheets/d/10fvEk1XQdnnB4n6r7dZcETGmXfZlGoDH/edit?usp=sharing&ouid=111283432074485448109&rtpof=true&sd=true)
 
